@@ -89,6 +89,31 @@ I'm a fullstack engineer who loves two things: **shipping practical products** a
       <p><a href="https://github.com/HolliShake/edusync-pro"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://hollishake.github.io/edusync-base/"><b>Official site</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏪 <a href="https://github.com/HolliShake/openstore">OpenStore</a></h3>
+      <p>Open-source POS and inventory for neighborhood shops. A public storefront plus staff tools for barcode checkout (cash and GCash), stock-in with weighted-average costing, losses and expenses, insights, and printable reports — with admin and cashier roles.</p>
+      <p>
+        <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+        <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white">
+        <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+        <img alt="Bun" src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white">
+        <img alt="MIT" src="https://img.shields.io/badge/MIT-license-blue?style=flat-square">
+      </p>
+      <p><a href="https://github.com/HolliShake/openstore"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://github.com/HolliShake/openstore#screenshots"><b>Screenshots</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐦‍⬛ <a href="https://github.com/HolliShake/crowc">CROWC</a></h3>
+      <p>A small typed language that transpiles to C and builds native executables with TinyCC. Generics, <code>!T</code> error results, checked arrays, a module system, and a built-in language server.</p>
+      <p>
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+        <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black">
+        <img alt="GPL-3.0" src="https://img.shields.io/badge/GPL--3.0-license-blue?style=flat-square">
+        <img alt="Transpiler" src="https://img.shields.io/badge/Transpiler-555?style=flat-square">
+      </p>
+      <p><a href="https://github.com/HolliShake/crowc"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://hollishake.github.io/crowc/"><b>Language reference</b></a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -100,7 +125,7 @@ I'm a fullstack engineer who loves two things: **shipping practical products** a
 | Project | Description | Stack |
 |:--|:--|:--|
 | [**EduSync Pro**](https://github.com/HolliShake/edusync-pro) | EdusyncERP rewrite with premium features | `.NET 10` · `React 19` |
-| [**OpenStore**](https://github.com/HolliShake/openstore) | Single-store POS and inventory app for neighborhood shops, with a public storefront, stock control, and sales reporting | `Next.js` · `Prisma` · `SQLite` · `Bun` |
+| [**OpenStore**](https://github.com/HolliShake/openstore) | Single-store POS and inventory app for neighborhood shops, with a public storefront, barcode checkout (cash and GCash), stock-in with weighted-average costing, losses and expenses, and printable reports | `Next.js` · `Prisma` · `SQLite` · `Bun` |
 | [**GeoCars**](https://github.com/HolliShake/geocars-fullstack-laravel) | Geographically-located car rental platform | `Laravel` |
 | [**EduPortal**](https://github.com/HolliShake/edusync-core-fullstack) | Edusync student LMS with CQI, rebuilt fullstack | `Laravel` |
 | [**ExpenseTracker**](https://github.com/HolliShake/expense-tracker) | Manage and visualize monthly expenses | — |
@@ -112,6 +137,7 @@ I'm a fullstack engineer who loves two things: **shipping practical products** a
 | Project | Description | Stack |
 |:--|:--|:--|
 | [**OpenScript**](https://github.com/HolliShake/openscripting) | Scripting language for backend and automation | `Go` |
+| [**CROWC**](https://github.com/HolliShake/crowc) | Small typed language that transpiles to C and compiles executables with TinyCC, with generics, error results, and a language server | `Python` · `C` |
 | [**ZayneScript**](https://github.com/HolliShake/zaynescript) | A programming language built for Zayne Andrew | `C` |
 | [**Obiwan**](https://github.com/HolliShake/obiwan) | Language designed for automation | `C#` |
 | [**Atom**](https://github.com/HolliShake/atomv3) | Open-source interpreted language | `Go` |

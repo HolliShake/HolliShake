@@ -32,17 +32,17 @@
 
 ## About
 
-I'm a fullstack engineer who loves two things: **shipping practical products** and **building programming languages from scratch**. I'd rather write my own compiler than read someone else's docs, and I turn most of my side projects into open-source CLI tools.
+I'm a fullstack engineer who loves two things: **shipping practical products** and **building programming languages from scratch**. I'd rather write my own compiler than read someone else's docs, and I turn most of my side projects into open-source CLI tools. Lately I've also been going down to the desktop layer, writing an X11 window manager and compositor in C.
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <b>🔭 Building</b><br/>
-      <sub>TypeScript &amp; Python</sub>
+      <sub>TypeScript, Python &amp; a C23 desktop shell</sub>
     </td>
     <td width="33%" valign="top">
       <b>🌱 Learning</b><br/>
-      <sub>Distributed systems</sub>
+      <sub>Distributed systems · Wayland</sub>
     </td>
     <td width="33%" valign="top">
       <b>🧪 Exploring</b><br/>
@@ -52,7 +52,7 @@ I'm a fullstack engineer who loves two things: **shipping practical products** a
   <tr>
     <td colspan="2" valign="top">
       <b>💬 Ask me about</b><br/>
-      <sub>Interpreters · VMs · parsers · Laravel · .NET · Next.js</sub>
+      <sub>Interpreters · VMs · parsers · X11 &amp; compositors · Laravel · .NET · Next.js</sub>
     </td>
     <td valign="top">
       <b>📚 Hobby</b><br/>
@@ -114,6 +114,20 @@ I'm a fullstack engineer who loves two things: **shipping practical products** a
       <p><a href="https://github.com/HolliShake/crowc"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://hollishake.github.io/crowc/"><b>Language reference</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🌌 <a href="https://github.com/HolliShake/galaxy-shell">GalaxyShell</a></h3>
+      <p>A self-contained Gruvbox-themed X11 desktop shell in C23: window manager, GLX compositor, top panel, floating dock, launcher, notification daemon and a live Settings GUI in one process, with no GTK or Qt shell runtime. Keyboard-driven tiling and workspaces, spring-based animations, a genie minimize effect, a StatusNotifierItem tray, and a backend-neutral UI layer prepared for a future Wayland port. Tested end to end under Xvfb with screenshot assertions and an ASan/UBSan target.</p>
+      <p>
+        <img alt="C23" src="https://img.shields.io/badge/C23-A8B9CC?style=flat-square&logo=c&logoColor=black">
+        <img alt="X11" src="https://img.shields.io/badge/X11-F28834?style=flat-square&logo=xorg&logoColor=white">
+        <img alt="OpenGL" src="https://img.shields.io/badge/GLX-5586A4?style=flat-square&logo=opengl&logoColor=white">
+        <img alt="Cairo" src="https://img.shields.io/badge/Cairo-555?style=flat-square">
+        <img alt="Gruvbox" src="https://img.shields.io/badge/Gruvbox-d79921?style=flat-square">
+      </p>
+      <p><a href="https://github.com/HolliShake/galaxy-shell"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://github.com/HolliShake/galaxy-shell/blob/main/Docs/BACKEND.md"><b>Backend design notes</b></a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -146,13 +160,19 @@ I'm a fullstack engineer who loves two things: **shipping practical products** a
 | [**Yellec**](https://github.com/HolliShake/yellec) | Easier-syntax language that targets C / tcc | `C` |
 | [**AorusVM**](https://github.com/HolliShake/aorusvm) | Virtual machine for D.I.Y. interpreter runtimes | `C` |
 
+### 🖥️ Desktop & systems
+
+| Project | Description | Stack |
+|:--|:--|:--|
+| [**GalaxyShell**](https://github.com/HolliShake/galaxy-shell) | Gruvbox X11 desktop shell with a window manager, GLX compositor, panel, dock, launcher, notifications and live Settings GUI in a single process. Includes an Xvfb smoke-test suite and an ASan/UBSan build target | `C23` · `X11` · `GLX` · `Cairo` · `D-Bus` |
+| [**Noctalia Util GUI**](https://github.com/HolliShake/noctalia-util-gui) | Desktop configuration manager for Noctalia Shell and Umbriel: searchable settings, palette theming, live schema explorer, and validated atomic saves | `Python` · `CustomTkinter` |
+| [**XFCE Utility**](https://github.com/HolliShake/xfce-util-gui) | Linux desktop app to browse and apply GTK, XFWM4, icon, cursor, and KDE Plasma themes, plus display-manager settings, from one interface | `Python` · `CustomTkinter` |
+
 ### 🛠️ Developer tools
 
 | Project | Description |
 |:--|:--|
-| [**Noctalia Util GUI**](https://github.com/HolliShake/noctalia-util-gui) | Desktop configuration manager for Noctalia Shell and Umbriel: searchable settings, palette theming, live schema explorer, and validated atomic saves. Built with `Python` · `CustomTkinter` |
 | [**Storm-Cli**](https://github.com/HolliShake/storm-cli) | Schema-to-source-code generator for Laravel 12+ and .NET 8+ |
-| [**XFCE Utility**](https://github.com/HolliShake/xfce-util-gui) | Linux desktop app to browse and apply GTK, XFWM4, icon, cursor, and KDE Plasma themes, plus display-manager settings, from one interface. Built with `Python` · `CustomTkinter` |
 | [**envx**](https://github.com/HolliShake/envx) | Dynamic environment generator |
 | [**serverless-iis**](https://github.com/HolliShake/serverless-iis) | Remote IIS web admin panel |
 
@@ -171,7 +191,7 @@ I'm a fullstack engineer who loves two things: **shipping practical products** a
   </tr>
   <tr>
     <td valign="middle"><b>Systems</b></td>
-    <td><img src="https://skillicons.dev/icons?i=c,go" alt="Systems: C, Go"/></td>
+    <td><img src="https://skillicons.dev/icons?i=c,go,linux" alt="Systems: C, Go, Linux"/></td>
   </tr>
   <tr>
     <td valign="middle"><b>Data &amp; DevOps</b></td>
@@ -227,6 +247,7 @@ I'm a fullstack engineer who loves two things: **shipping practical products** a
 - 📚 I collect cheat sheets
 - 🎵 I code better when I'm alone
 - 🛠 I'd rather write my own compiler than read someone else's docs
+- 🪟 I decided a window manager was a reasonable weekend-sized project (it was not)
 
 </details>
 
